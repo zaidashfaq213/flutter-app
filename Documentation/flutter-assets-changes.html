@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <title>Restart-Docs</title>
+    
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta name="description" content="documentation">
+    <meta name="author" content="misoftwares">    
+    <link rel="shortcut icon" href="assets/images/logo-mini.png"> 
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome JS-->
+    <script defer src="assets/fontawesome/js/all.min.js"></script>
+    
+    <!-- Plugins CSS -->
+    <!-- <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.2/styles/atom-one-dark.min.css"> -->
+    <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
+
+    <!-- Theme CSS -->  
+    <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+    <link id="theme-style" rel="stylesheet" href="assets/css/other.css">
+
+	   <!-- Bootstrap CSS -->
+	   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+	   <!-- highlight.js CSS -->
+	   <link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css" rel="stylesheet">
+
+</head> 
+
+<body class="docs-page">    
+    <header class="header fixed-top">	    
+        <div class="branding docs-branding">
+            <div class="container-fluid position-relative py-2">
+                <div class="docs-logo-wrapper">
+					<button id="docs-sidebar-toggler" class="docs-sidebar-toggler docs-sidebar-visible me-2 d-xl-none" type="button">
+	                    <span></span>
+	                    <span></span>
+	                    <span></span>
+	                </button>
+	                <div class="site-logo"><a class="navbar-brand" href="index.html"><img class="logo-icon me-2" src="assets/images/logo.png" width="200" class="img-fluid" alt="logo"></a></div>    
+                </div><!--//docs-logo-wrapper-->
+	            <div class="docs-top-utilities d-flex justify-content-end align-items-center me-4">
+		            <a href="#" class="btn btn-theme d-flex d-lg-flex">Buy</a>
+	            </div><!--//docs-top-utilities-->
+            </div><!--//container-->
+        </div><!--//branding-->
+    </header><!--//header-->
+    
+    
+    <div class="docs-wrapper">
+	    <div id="docs-sidebar" class="docs-sidebar">
+		    <nav id="docs-nav" class="docs-nav navbar">
+			    <ul class="section-items list-unstyled nav flex-column pb-3">
+				    <li class="nav-item section-title"><a class="nav-link active" href="javascript:void(0);"><span class="theme-icon-holder me-2"><i class="fas fa-map-signs"></i></span>Installation</a></li>
+				    <li class="nav-item"><a class="nav-link" href="index.html">Server-Installation</a></li>
+				    <li class="nav-item"><a class="nav-link" href="backend-config.html">Admin Panel Configuration</a></li>
+				    <li class="nav-item"><a class="nav-link" href="flutter-android.html">Flutter-Android Setup</a></li>
+				    <li class="nav-item"><a class="nav-link" href="flutter-ios.html">Flutter-IOS Setup</a></li>
+				    <li class="nav-item"><a class="nav-link" href="flutter-translate.html">Flutter-Translation Setup</a></li>
+				    <li class="nav-item"><a class="nav-link active" href="flutter-assets-changes.html">Flutter-Assets Changes</a></li>
+				    <li class="nav-item"><a class="nav-link" href="payment-gateway.html">Payment Gateway</a></li>
+				    <li class="nav-item"><a class="nav-link" href="sms-gateway.html">SMS Gateway</a></li>	
+				    <li class="nav-item"><a class="nav-link" href="admin-app.html">Admin App</a></li>
+                    <li class="nav-item"><a class="nav-link" href="web-booking.html">Web Booking Setup</a></li>	
+					<li class="nav-item"><a class="nav-link" href="dispatcher-pro-setup.html">Dispatcher Pro and Agent Addon Setup</a></li>	
+          			<li class="nav-item"><a class="nav-link" href="franchise-addon-setup.html">Franchise Addon Setup</a></li>	    
+				    <li class="nav-item section-title mt-3"><a class="nav-link" href="javascript:void(0);"><span class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>User Manual</a></li>
+				    <li class="nav-item"><a class="nav-link" href="admin-app-setup.html">Required Admin-App Setup</a></li>
+					 <li class="nav-item"><a class="nav-link" href="admin-panel-guidebook.html">Admin Panel Guidebook</a></li>                     
+					 <li class="nav-item"><a class="nav-link" href="mapkey-guidebook.html">MapKey Guidebook</a></li>
+				    <li class="nav-item section-title mt-3"><a class="nav-link" href="javascript:void(0);"><span class="theme-icon-holder me-2"><i class="fas fa-box"></i></span>Update</a></li>
+				    <li class="nav-item"><a class="nav-link" href="admin-app-update.html">Admin-App</a></li>
+				    <li class="nav-item"><a class="nav-link" href="mobile-app-update.html">Mobile App</a></li>
+				    <li class="nav-item section-title mt-3"><a class="nav-link" href="javascript:void(0);"><span class="theme-icon-holder me-2"><i class="fas fa-bug"></i></span>Common Issues</a></li>
+				    <li class="nav-item"><a class="nav-link" href="server-app-issue.html">Server-App Issues</a></li>
+				    <li class="nav-item"><a class="nav-link" href="flutter-app-issue.html">Flutter-App Issues</a></li>
+			    </ul>
+
+		    </nav><!--//docs-nav-->
+	    </div><!--//docs-sidebar-->
+	    <div class="docs-content">
+		    <div class="container">
+				<div class="row">
+                    <div class="col-md-6 col-lg-9">		
+			    <article class="docs-article" id="section-1">
+				    <header class="docs-header">
+					    <h1 class="docs-heading">Flutter Assets Changes</h1>
+<!-- Color  -->
+                        <section class="docs-section" id="color-change">
+                            <h2 class="section-heading"><span class="text-theme me-2">1.</span>Color Change</h2>
+                            <p  class="fw-bold"><strong>File Location : project/lib/common/app_colors.dart</strong></p>
+                            <p>just update the below parameter to change the app color</p>
+                            <ul>
+                                <li>Color primary = const Color(0xffFCB13D);</li>
+                                <li>Color secondary = const Color(0xffFCB13D);</li>
+                            </ul>
+							<br>
+							<p> button and button text color update the below parameter to change color</p>
+                            <ul>
+                                <li>Color buttonColor = const Color(0xFF16AD70);</li>
+                                <li>Color buttonTextColor = const Color(0xFFFFFFFF);</li>
+                            </ul>
+							<p>Bottom navigationbar Light mode colors (Only for Users)</p>
+                            <ul>
+                                <li> static const Color bottomNavigationBarColor = Color(0xFFFFFFFF);</li>
+                                <li> static const Color bottomNavigationBarShadowColor =Color(0x1A000000); // Black with 0.1 opacity</li>
+								<li> static const Color bottomNavigationBarSelectedColor = Color(0xFF000000);</li>
+								<li> static const Color bottomNavigationBarUnSelectedColor = Color(0xFF565D6D);</li>
+                            </ul>
+
+							<p>Bottom navigationbar Dark mode colors (Only for Users)</p>
+                            <ul>
+                                <li> static const Color bottomNavigationBarColorDark = Color.fromARGB(255, 8, 9, 10);</li>
+                                <li>  static const Color bottomNavigationBarShadowColorDark = Color(0x33000000); // Denser black shadow for dark mode</li>
+								<li>  static const Color bottomNavigationBarSelectedColorDark = Color(0xFFFFFFFF);</li>
+								<li>  static const Color bottomNavigationBarUnSelectedColorDark = Color(0xFF99AABE);</li>
+                            </ul>
+
+<!-- icons  -->					    
+                        <section class="docs-section" id="icons-change">
+                            <h2 class="section-heading"><span class="text-theme me-2">2.</span>Icons Change</h2>
+                        <p class="fw-bold"><strong>Android </strong></p>	
+                            <ol>
+								<li>replace icons images in following folders in given name</li>
+								<ul>
+									<li>project/assets/images/ - logo.png</li>
+									<li>project/assets/images/ - icon.png</li>
+									<li>project/assets/images/ - loader_image.png</li>
+									<!-- <li>project/assets/images/ - icon.png (circle image 500x500, only for driver)</li> -->
+									<li>project/android/app/src/main/res/mipmap-hdpi - ic_launcher.png (72x72)</li>
+									<li>project/android/app/src/main/res/mipmap-mdpi - ic_launcher.png (48x48)</li>
+									<li>project/android/app/src/main/res/mipmap-xhdpi - ic_launcher.png (96x96)</li>
+									<li>project/android/app/src/main/res/mipmap-xxhdpi - ic_launcher.png (144x144)</li>
+									<li>project/android/app/src/main/res/mipmap-xxxhdpi - ic_launcher.png (192x192)</li>
+									<li>project/android/app/src/main/res/drawable/ - logo.png</li>
+								</ul>
+							</ol>
+														
+<h3 class="section-title underline underline-success">You can use this link for icon change</h3><br>
+<div class="container mt-5">
+<div class="code-block">
+<button class="copy-btn" data-code="codeToCopy12"><i class="fa fa-copy me-2"></i>Copy</button>
+<pre><code id="codeToCopy12" class="php">
+	https://romannurik.github.io/AndroidAssetStudio/icons-launcher.html#foreground.type=image&foreground.space.trim=0&foreground.space.pad=0&foreColor=rgba(96%2C%20125%2C%20139%2C%200)&backColor=rgb(156%2C%2039%2C%20176)&crop=0&backgroundShape=circle&effects=none&name=ic_launcher	
+</code></pre></section> <br>
+                        <p class="fw-bold"><strong>iOS </strong></p>
+
+                        <li>replace App Icon in assets in the folder in following size and names without alpha and transparent background
+                            <strong class="fw-bold">project/ios/Runner/Assets.xcassets/AppIcon.appiconset/</strong>
+                        </li>
+                        <p> Icon-App-20x20@1x.png - (20x20) x1 size - 20x20</p>
+                        <p>Icon-App-20x20@2x.png - (20x20) x2 size - 40x40</p>
+                        <p> Icon-App-20x20@3x.png - (20x20) x3 size - 60x60</p>
+                        <p>Icon-App-29x29@1x.png - (29x29) x1 size - 29x29</p>
+                        <p>Icon-App-29x29@2x.png - (29x29) x2 size - 58x58</p>
+                        <p>Icon-App-29x29@3x.png - (29x29) x3 size - 87x87</p>
+                        <p>Icon-App-40x40@1x.png - (40x40) x1 size - 40x40</p>
+                        <p>Icon-App-40x40@2x.png - (40x40) x2 size - 80x80</p>
+                        <p>Icon-App-40x40@3x.png - (40x40) x3 size - 120x120</p>
+                        <p>Icon-App-60x60@2x.png - (60x60) x2 size - 120x120</p>
+                        <p>Icon-App-60x60@3x.png - (60x60) x3 size - 180x180</p>
+                        <p>Icon-App-76x76@1x.png - (76x76) x1 size - 76x76</p>
+                        <p>Icon-App-76x76@2x.png - (76x76) x2 size - 152x152</p>
+                        <p>Icon-App-83.5x83.5@2x.png - (83.5x83.5) x2 size - 167x167</p>
+                        <p>Icon-App-1024x1024@1x.png - (1024x1024) x1 size - 1024x1024</p>
+
+						</section> <br>	
+
+<!-- image  -->
+                        <section class="docs-section" id="images-change">
+							<h2 class="section-heading"><span class="text-theme me-2">3.</span>Images Change</h2>
+							
+						<p class="fw-bold"><strong>note: If you change a file, change the file name as previous file name </strong></p>	
+                        <l>
+                            <li>Images can be change in below location</li>
+                        </l>	
+                        <p> "project/assets/images/..."</p>
+						</section>
+
+<!-- audio  -->
+                        <section class="docs-section" id="audio-change">
+                            <h2 class="section-heading"><span class="text-theme me-2">4.</span>Audio Change</h2>
+                            
+                        <p class="fw-bold"><strong>note: If you change a file, change the file name as previous file name </strong></p>	
+                        <l>
+                            <li>Audio files can be change in below location</li>
+                        </l>	
+                        <p> "project/assets/audio/..."</p>	
+                        </section>	
+<!-- audio  -->
+                        
+						
+
+					<div class="d-flex justify-content-between mt-4">
+						<a href="flutter-ios.html" class="btn btn-secondary">&larr; Previous</a>
+						<a href="payment-gateway.html" class="btn btn-theme">Next &rarr;</a>
+					</div>
+			    </article>
+			</div>
+			<div class="col-lg-3">
+				<div class="docs-toc" id="small-nav">
+					<nav id="toc" class="toc">
+						<nav id="docs-nav" class="docs-nav navbar">
+							<ul class="section-items list-unstyled nav flex-column pb-3">
+								<li class="nav-item section-title mt-3"><a class="nav-link scrollto active" href="#section-3"><span class="theme-icon-holder me-2"><i class="fas fa-box"></i></span>Flutter Assets Changes</a></li>
+								<li class="nav-item"><a class="nav-link scrollto" href="#color-change">1.Color change</a></li>
+								<li class="nav-item"><a class="nav-link scrollto" href="#icons-change">2.Icons change</a></li>
+								<li class="nav-item"><a class="nav-link scrollto" href="#images-change">3.Images change</a></li>
+								<li class="nav-item"><a class="nav-link scrollto" href="#audio-change">4.Audio change</a></li>
+							</ul>
+					</nav>
+				</div>
+			</div>
+				
+		<div class="col-lg-9">
+			    <footer class="footer">
+				    <div class="container text-center py-5">
+				        <!--/* This template is free as long as you keep the footer attribution link. If you'd like to use the template without the attribution link, you can buy the commercial license via our website: themes.3rdwavemedia.com Thank you for your support. :) */-->
+			            <small class="copyright">Misoftwares</small>
+				        <ul class="social-list list-unstyled pt-4 mb-0">
+				            <li class="list-inline-item"><a href="#"><i class="fab fa-twitter fa-fw"></i></a></li>
+				            <li class="list-inline-item"><a href="#"><i class="fab fa-facebook-f fa-fw"></i></a></li>
+				            <li class="list-inline-item">
+							  <a href="https://www.instagram.com/mi_softwares/" target="_blank" rel="noopener noreferrer">
+							    <i class="fab fa-instagram fa-fw"></i>
+							  </a>
+							</li>
+				        </ul><!--//social-list-->
+				    </div>
+			    </footer>
+			</div>
+		</div>	
+		    </div> 
+	    </div>
+    </div><!--//docs-wrapper-->
+
+ <!-- Optional: Custom CSS for dark theme -->
+<style>
+	.hljs {
+	background: #000000;
+	color: #ffffff;
+	}
+</style>
+	 <!-- Bootstrap JS -->
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+	<!-- highlight.js JS -->
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+    <!-- Javascript -->          
+    <script src="assets/plugins/popper.min.js"></script>
+    <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>  
+    
+    
+    <!-- Page Specific JS -->
+    <script src="assets/plugins/smoothscroll.min.js"></script>
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.8/highlight.min.js"></script> -->
+    <!-- <script src="assets/js/highlight-custom.js"></script>  -->
+    <script src="assets/plugins/simplelightbox/simple-lightbox.min.js"></script>      
+    <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script> 
+    <script src="assets/js/docs.js"></script> 
+    <script src="assets/js/other.js"></script> 
+
+</body>
+</html> 
+

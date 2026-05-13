@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "987654321098",
+    "project_id": "restart-user",
+    "storage_bucket": "restart-user.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:987654321098:android:fedcba0987654321fedcba",
+        "android_client_info": {
+          "package_name": "com.restart.user"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummyKeyForUserApp0987654321"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

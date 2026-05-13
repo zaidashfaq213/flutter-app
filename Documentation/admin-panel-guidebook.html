@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Restart-Docs</title>
+
+  <!-- Meta -->
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description" content="documentation">
+  <meta name="author" content="misoftwares">
+  <link rel="shortcut icon" href="assets/images/logo-mini.png">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome JS-->
+  <script defer src="assets/fontawesome/js/all.min.js"></script>
+
+  <!-- Plugins CSS -->
+  <!-- <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.2/styles/atom-one-dark.min.css"> -->
+  <link rel="stylesheet" href="assets/plugins/simplelightbox/simple-lightbox.min.css">
+
+  <!-- Theme CSS -->
+  <link id="theme-style" rel="stylesheet" href="assets/css/theme.css">
+  <link id="theme-style" rel="stylesheet" href="assets/css/other.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- highlight.js CSS -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/default.min.css" rel="stylesheet">
+
+</head>
+
+<body class="docs-page">
+  <header class="header fixed-top">
+    <div class="branding docs-branding">
+      <div class="container-fluid position-relative py-2">
+        <div class="docs-logo-wrapper">
+          <button id="docs-sidebar-toggler" class="docs-sidebar-toggler docs-sidebar-visible me-2 d-xl-none"
+            type="button">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="site-logo"><a class="navbar-brand" href="index.html"><img class="logo-icon me-2"
+                src="assets/images/logo.png" width="200" class="img-fluid" alt="logo"></a></div>
+        </div><!--//docs-logo-wrapper-->
+        <div class="docs-top-utilities d-flex justify-content-end align-items-center me-4">
+          <a href="#" class="btn btn-theme d-flex d-lg-flex">Buy</a>
+        </div><!--//docs-top-utilities-->
+      </div><!--//container-->
+    </div><!--//branding-->
+  </header><!--//header-->
+
+
+  <div class="docs-wrapper">
+    <div id="docs-sidebar" class="docs-sidebar">
+      <nav id="docs-nav" class="docs-nav navbar">
+        <ul class="section-items list-unstyled nav flex-column pb-3">
+          <li class="nav-item section-title"><a class="nav-link" href="javascript:void(0);"><span
+                class="theme-icon-holder me-2"><i class="fas fa-map-signs"></i></span>Installation</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html">Server-Installation</a></li>
+          <li class="nav-item"><a class="nav-link" href="backend-config.html">Admin Panel Configuration</a></li>
+          <li class="nav-item"><a class="nav-link" href="flutter-android.html">Flutter-Android Setup</a></li>
+          <li class="nav-item"><a class="nav-link" href="flutter-ios.html">Flutter-IOS Setup</a></li>
+          <li class="nav-item"><a class="nav-link" href="flutter-translate.html">Flutter-Translation Setup</a></li>
+          <li class="nav-item"><a class="nav-link" href="flutter-assets-changes.html">Flutter-Assets Changes</a></li>
+          <li class="nav-item"><a class="nav-link" href="payment-gateway.html">Payment Gateway</a></li>
+          <li class="nav-item"><a class="nav-link" href="admin-app.html">Admin App</a></li>
+          <li class="nav-item"><a class="nav-link" href="web-booking.html">Web Booking Setup</a></li>
+          <li class="nav-item"><a class="nav-link" href="dispatcher-pro-setup.html">Dispatcher Pro and Agent Addon Setup</a></li>
+          <li class="nav-item"><a class="nav-link" href="franchise-addon-setup.html">Franchise Addon Setup</a></li>
+          <li class="nav-item section-title mt-3"><a class="nav-link" href="javascript:void(0);"><span
+                class="theme-icon-holder me-2"><i class="fas fa-book"></i></span>User Manual</a></li>
+          <li class="nav-item"><a class="nav-link" href="admin-app-setup.html">Required Admin-App Setup</a></li>
+          <li class="nav-item"><a class="nav-link active" href="admin-panel-guidebook.html">Admin Panel Guidebook</a>
+          </li>
+                               <li class="nav-item"><a class="nav-link" href="mapkey-guidebook.html">MapKey Guidebook</a></li>
+
+          <li class="nav-item section-title mt-3"><a class="nav-link" href="javascript:void(0);"><span
+                class="theme-icon-holder me-2"><i class="fas fa-box"></i></span>Update</a></li>
+          <li class="nav-item"><a class="nav-link" href="admin-app-update.html">Admin-App</a></li>
+          <li class="nav-item"><a class="nav-link" href="mobile-app-update.html">Mobile App</a></li>
+          <li class="nav-item section-title mt-3"><a class="nav-link active" href="javascript:void(0);"><span
+                class="theme-icon-holder me-2"><i class="fas fa-bug"></i></span>Common Issues</a></li>
+          <li class="nav-item"><a class="nav-link active" href="server-app-issue.html">Server-App Issues</a></li>
+          <li class="nav-item"><a class="nav-link" href="flutter-app-issue.html">Flutter-App Issues</a></li>
+        </ul>
+
+      </nav><!--//docs-nav-->
+    </div><!--//docs-sidebar-->
+    <div class="docs-content">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6 col-lg-9">
+            <article class="docs-article" id="section-1">
+              <header class="docs-header">
+                <h1 class="docs-title">User Manual for Admin Panel & App (Top Highlighted Features)</h1>
+
+
+                <!-- 1. overview --> 
+                <section class="docs-section" id="overview">
+                  <h2 class="section-heading"><span class="text-theme me-2">1.</span>Overview</h2>
+                  <p>This guide covers the most essential features of our Admin Panel and Mobile App. It is designed to
+                    help new and existing users quickly understand and operate the core functionalities.</p>
+                </section>
+
+                <!-- 2. User Referral Setup -->
+                <section class="docs-section" id="user_referral_setup">
+                  <h3 class="section-title"><span class="text-theme me-2">2.</span>User Referral Setup</h3>
+
+                  <div class="section-content">
+
+                    <strong>✅ User Referral</strong>
+                    <ul>
+                      <li>Users can share their referral code with others.</li>
+                      <li>They receive rewards for every successful referral.</li>
+                    </ul>
+                    <p>📍 <strong>Admin Path:</strong> <code>Users → Referral Settings → User Referral Section</code>
+                    </p>
+
+                    <strong>✅ Driver Referral</strong>
+                    <ul>
+                      <li>Drivers can refer both Users and other Drivers to earn more rewards.</li>
+                    </ul>
+                    <p>📍 <strong>Admin Path:</strong>
+                      <code>Drivers → Referral Settings → Driver Referral Section</code>
+                    </p>
+
+                  </div>
+                </section>
+                <!-- 3. Driver Incentives -->
+                <section class="docs-section" id="driver_incent">
+                  <h3 class="section-title"><span class="text-theme me-2">3.</span>Driver Incentives</h3>
+
+                  <div class="section-content">
+                    <p>Admins can set daily and weekly incentives for drivers based on ride targets using this feature.
+                    </p>
+
+                    <p>📍 <strong>Admin Path:</strong>
+                      <code>Home → Price Management → Set Price → [Actions Column] → Driver Incentives</code>
+                    </p>
+
+                    <h6>✅ Daily Incentives</h6>
+                    <p>Set targets drivers need to achieve per day to earn rewards.</p>
+                    <ul>
+                      <li><strong>Minimum Rides:</strong> Daily ride target</li>
+                      <li><strong>Incentive Amount:</strong> Reward upon target completion</li>
+                    </ul>
+
+                    <h6>✅ Weekly Incentives</h6>
+                    <p>Set targets for the week to reward consistent performance.</p>
+                    <ul>
+                      <li><strong>Minimum Rides:</strong> Weekly ride target</li>
+                      <li><strong>Incentive Amount:</strong> Reward upon weekly goal</li>
+                    </ul>
+
+                    <h5 class="mt-4"><strong>▶️ Watch: How to Set Driver Incentives</strong></h5>
+                    <div class="ratio ratio-16x9" style="max-width: 600px;">
+                      <iframe src="https://www.youtube.com/embed/tqR2E424yqc" title="How to Set Driver Incentives"
+                        frameborder="0" allowfullscreen>
+                      </iframe>
+                    </div>
+                  </div>
+                </section>
+
+
+                <!-- 4. Driver Rewards -->
+                <section class="docs-section" id="driver_rewards">
+                  <h3 class="section-title"><span class="text-theme me-2">4.</span>Driver Rewards</h3>
+
+                  <div class="section-content">
+                    <p>Set up loyalty points and reward levels for drivers based on their completed rides and total
+                      earnings.</p>
+
+                    <p>📍 <strong>Admin Path:</strong>
+                      <code>Home → Price Management → Set Price → [Actions Column] → Driver Rewards</code>
+                    </p>
+
+                    <ul>
+                      <li>Define currency to reward point conversion rate.</li>
+                      <li>Add multiple reward levels (e.g., Silver, Gold).</li>
+                      <li>Set ride or earning milestones required to reach each level.</li>
+                    </ul>
+
+                    <h5 class="mt-4"><strong>▶️ Watch: How to Set Driver Rewards</strong></h5>
+                    <div class="ratio ratio-16x9" style="max-width: 600px;">
+                      <iframe src="https://www.youtube.com/embed/6q0Ef9YJQtI" title="How to Set Driver Rewards"
+                        frameborder="0" allowfullscreen>
+                      </iframe>
+                    </div>
+                  </div>
+                </section>
+
+
+
+
+                <br>
+                </ul>
+                </ul>
+                </section>
+
+                <!-- 5. Surge Setup -->
+                <section class="docs-section" id="surge_setup">
+                  <h3 class="section-title"><span class="text-theme me-2">5.</span>Surge Setup</h3>
+
+                  <div class="section-content">
+                    <p>Configure surge pricing for specific days and time slots to manage high-demand periods
+                      efficiently.</p>
+
+                    <p>📍 <strong>Admin Path:</strong>
+                      <code>Home → Price Management → Set Price → [Actions Column] → Surge</code>
+                    </p>
+
+                    <ul>
+                      <li><strong>Select Day(s):</strong> Choose one or more days (Sunday to Saturday).</li>
+                      <li><strong>Set Time Range:</strong> Define "From" and "To" times during which surge pricing
+                        should apply.</li>
+                      <li><strong>Set Surge Percentage:</strong> Enter the surge distance price multiplier (e.g., 20%).
+                      </li>
+                    </ul>
+
+                    <p><strong>ℹ️ Note:</strong> The surge pricing configured here will directly affect the final fare
+                      calculated under the distance-based pricing. The fare will be adjusted based on the defined surge
+                      percentage during the selected days and times.</p>
+                  </div>
+                </section>
+
+                <!-- 6. Customization Settings -->
+                <section class="docs-section" id="customization_settings">
+                  <h3 class="section-title"><span class="text-theme me-2">6.</span>Customization Settings</h3>
+
+                  <div class="section-content">
+                    <p>Use this section to enable or disable features across the mobile apps (User, Driver, Owner) as
+                      per your business requirements.</p>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Settings → Customization Settings</code></p>
+
+                    <p><strong>✅ Key Categories:</strong></p>
+
+                    <p><strong>🔹 General Settings:</strong></p>
+                    <ul>
+                      <li>Modules: Taxi / Delivery / Both</li>
+                      <li>Default Country Code: e.g., India (IN), Hong Kong (HK)</li>
+                      <li>Navigation Option: Show WAZE in Driver App</li>
+                      <li>Instant Ride, Ride Later, Outstation Ride</li>
+                      <li>Wallet Features (User, Driver, Owner)</li>
+                      <li>Wallet Transfers (User ↔ Driver ↔ Owner)</li>
+                      <li>Rental Ride (Taxi/Delivery)</li>
+                      <li>Email OTP, Ride OTP (Normal & Delivery)</li>
+                      <li>Owner Module, Web Booking, Ride without Destination</li>
+                    </ul>
+
+                    <p><strong>🔹 Loyalty & Incentives:</strong></p>
+                    <ul>
+                      <li>Enable Incentive Feature</li>
+                      <li>Enable Driver Loyalty</li>
+                      <li>Enable Driver Leaderboard</li>
+                    </ul>
+
+                    <p><strong>🔹 Map & UI:</strong></p>
+                    <ul>
+                      <li>Enable Country Restriction on Map</li>
+                      <li>Enable Map Appearance Edit on App</li>
+                      <li>Enable Landing Website</li>
+                    </ul>
+
+                    <p><strong>🔹 Booking Preferences:</strong></p>
+                    <ul>
+                      <li>Enable Pet & Luggage Preferences</li>
+                      <li>Enable Shipment Load/Unload</li>
+                      <li>Enable Digital Signature</li>
+                      <li>Enable ETA Price Update (Excluding waiting charges)</li>
+                    </ul>
+
+                    <p><strong>🔹 Admin & Support:</strong></p>
+                    <ul>
+                      <li>Enable Sub Vehicle Type</li>
+                      <li>Enable Additional Charges Feature</li>
+                      <li>Enable Support Ticket System</li>
+                      <li>Enable Driver Disapprove on Update</li>
+                      <li>Enable Single Landing Page</li>
+                    </ul>
+
+                    <p><strong>✅ All settings are toggle-based:</strong><br>
+                      You can easily turn ON or OFF any feature depending on your operational needs.</p>
+                  </div>
+                </section>
+
+                <!-- 7. Heat Map & God’s Eye -->
+                <section class="docs-section" id="heatmap_godseye">
+                  <h3 class="section-title"><span class="text-theme me-2">7.</span>Heat Map & God’s Eye</h3>
+
+                  <div class="section-content">
+
+                    <!-- 7.1 Heat Map -->
+                    <h5><strong>7.1 Heat Map</strong></h5>
+                    <p>The Heat Map helps identify high-demand areas based on real-time ride request activity. It
+                      visually guides drivers to move toward busier zones to maximize ride opportunities.</p>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Geofencing → Heat Map</code></p>
+
+                    <ul>
+                      <li>Displays hotspots where ride demand is high.</li>
+                      <li>Helps drivers reposition themselves toward high-request areas.</li>
+                      <li><strong>Color Indicators:</strong>
+                        <ul>
+                          <li>🔥 <strong>Red/Warm:</strong> High demand</li>
+                          <li>🟡 <strong>Yellow:</strong> Moderate demand</li>
+                          <li>🔵 <strong>Blue:</strong> Low demand</li>
+                        </ul>
+                      </li>
+                    </ul>
+
+                    <p><strong>✅ Key Controls:</strong></p>
+                    <ul>
+                      <li><strong>Radius Slider:</strong> Adjust the coverage radius for heat visibility.</li>
+                      <li><strong>Visibility Type:</strong> Switch between Default, Warm, or Cool views.</li>
+                      <li><strong>Opacity:</strong> Manage overlay transparency for better map readability.</li>
+                    </ul>
+
+                    <p>This tool enhances driver efficiency and helps reduce user wait times by balancing supply with
+                      real-time demand.</p>
+
+                    <!-- <hr class="my-4" /> -->
+
+                    <!-- 7.2 God’s Eye -->
+                    <h5><strong>7.2 God’s Eye</strong></h5>
+                    <p>The God’s Eye feature gives admins a real-time visual overview of all driver activities and
+                      locations on the map.</p>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Geofencing → God’s Eye</code></p>
+
+                    <p><strong>✅ Key Filters & Options:</strong></p>
+                    <ul>
+                      <li><strong>Service Location:</strong> Choose the specific region to monitor.</li>
+                      <li><strong>Driver Status:</strong> Filter drivers based on:
+                        <ul>
+                          <li>Online</li>
+                          <li>Offline</li>
+                          <li>On Ride</li>
+                        </ul>
+                      </li>
+                      <li><strong>Mode Selection:</strong> Choose between different viewing or tracking modes (if
+                        applicable).</li>
+                      <li><strong>Vehicle Types:</strong> Filter by vehicle category (e.g., bike, car, van).</li>
+                    </ul>
+
+                    <p>Once filters are applied, the map shows live driver locations based on the selected criteria.</p>
+
+                  </div>
+                </section>
+
+                <!-- 8. Bidding Setup -->
+                <section class="docs-section" id="bidding_setup">
+                  <h3 class="section-title"><span class="text-theme me-2">8.</span>Bidding Setup</h3>
+
+                  <div class="section-content">
+                    <p>The bidding option allows drivers to compete for ride requests instead of rides being
+                      auto-assigned. This provides flexibility in trip assignment and can be useful in certain business
+                      models.</p>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Price Management → Vehicle Type</code></p>
+
+                    <p><strong>Steps to Enable Bidding:</strong></p>
+                    <ul>
+                      <li>In the Vehicle Type table, locate the vehicle category you wish to configure.</li>
+                      <li>Click the ✏️ <strong>Edit</strong> icon under the <strong>Actions</strong> column.</li>
+                      <li>Scroll down to the <strong>Trip Dispatch Type</strong> section.</li>
+                      <li>Select one of the following options:
+                        <ul>
+                          <li><strong>Bidding:</strong> Only bidding mode enabled</li>
+                          <li><strong>Normal:</strong> Standard auto-dispatch mode</li>
+                          <li><strong>All:</strong> Supports both auto-dispatch and bidding</li>
+                        </ul>
+                      </li>
+                      <li>Click <strong>Save</strong> to apply the changes.</li>
+                    </ul>
+                  </div>
+                </section>
+
+                <!-- 9. Rental Package Types -->
+                <section class="docs-section" id="rental_package_types">
+                  <h3 class="section-title"><span class="text-theme me-2">9.</span>Rental Package Types</h3>
+
+                  <div class="section-content">
+                    <p><strong>Create and manage rental packages</strong> tailored to different transport types such as
+                      Taxi or Delivery. These packages allow users to book rentals with predefined time and distance
+                      limits.</p>
+
+                    <p><strong>Rental</strong> means the ride is based on a <strong>fixed time and distance</strong>
+                      with a base price. For every extra distance beyond the free limit, <strong>Distance Price</strong>
+                      will be charged, and after the free time ends, <strong>Time Price per Minute</strong> will also
+                      apply. This structure ensures clarity and predictability in rental fare calculations.</p>
+
+
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Price Management → Rental Package Types</code></p>
+
+                    <p><strong>✅ How to Add a Rental Package:</strong></p>
+                    <ul>
+                      <li>Click the <strong>“Add”</strong> button.</li>
+                      <li>Fill in the following details:
+                        <ul>
+                          <li><strong>Transport Type*:</strong> Select the applicable transport mode (e.g., Taxi,
+                            Delivery).</li>
+                          <li><strong>Name*:</strong> Provide a name for the rental package.</li>
+                          <li><strong>Short Description*:</strong> Enter a brief summary of the package.</li>
+                          <li><strong>Description*:</strong> Provide detailed information about what the package
+                            includes.</li>
+                        </ul>
+                      </li>
+                      <li>Click <strong>Save</strong> to finalize the rental package.</li>
+                    </ul>
+
+                    <p><strong>💰 How to Set Rental Package Price:</strong></p>
+                    <p>📍 <strong>Admin Path:</strong>
+                      <code>Home → Price Management → Set Price → Under Actions, choose "Set Package Price"</code>
+                    </p>
+                    <p>Click the <strong>Add Package</strong> button and fill in the required fields:</p>
+                    <ul>
+                      <li><strong>Package Type*:</strong> Select from the list of rental packages created under
+                        <strong>Rental Package Types</strong>. The names you added there will appear here as selectable
+                        options.
+                      </li>
+
+                      <li><strong>Base Price*:</strong> Enter the starting price for the package.</li>
+                      <li><strong>Free Distance (Miles)*:</strong> Define the included distance without extra charges.
+                      </li>
+                      <li><strong>Distance Price*:</strong> Price per extra mile/kilometer beyond the free limit.</li>
+                      <li><strong>Free Time (Minutes)*:</strong> Define the free usage time included.</li>
+                      <li><strong>Time Price per Minute*:</strong> Price per extra minute after the free time.</li>
+                      <li><strong>Cancellation Fee*:</strong> Set the applicable cancellation fee.</li>
+                    </ul>
+                    <p>Click <strong>Save</strong> to apply and finalize the rental package pricing.</p>
+                  </div>
+                </section>
+
+
+                <!-- 10. Subscription Settings -->
+                <section class="docs-section" id="subscription_settings">
+                  <h3 class="section-title"><span class="text-theme me-2">10.</span>Subscription Settings</h3>
+
+                  <div class="section-content">
+                    <p><strong>Configure how drivers are charged</strong> for using the platform. Admins can choose
+                      between commission-based payments, subscription plans, or a combination of both.</p>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Driver Management → Subscriptions</code></p>
+
+                    <p><strong>✅ Commission & Subscription Modes:</strong></p>
+                    <ul>
+                      <li><strong>Enable Commission Only:</strong> Drivers pay a commission on each completed trip.</li>
+                      <li><strong>Enable Subscription Only:</strong> Drivers pay a fixed fee for a subscription period.
+                      </li>
+                      <li><strong>Enable Subscription and Commission:</strong> Both methods are active simultaneously.
+                      </li>
+                    </ul>
+
+                    <p><strong>✅ How to Add a Subscription Plan:</strong></p>
+                    <ul>
+                      <li>Click the <strong>“Add”</strong> button.</li>
+                      <li>Fill in the required fields:
+                        <ul>
+                          <li><strong>Transport Type*:</strong> Select the service category (e.g., Taxi, Delivery).</li>
+                          <li><strong>Vehicle Type*:</strong> Choose the applicable vehicle class.</li>
+                          <li><strong>Name*:</strong> Provide a title for the subscription (e.g., Weekly Plan).</li>
+                          <li><strong>Subscription Duration in Days*:</strong> Set the length of the subscription
+                            period.</li>
+                          <li><strong>Amount*:</strong> Enter the cost of the plan (e.g., ₹500).</li>
+                          <li><strong>Description*:</strong> Add details explaining the plan’s features.</li>
+                        </ul>
+                      </li>
+                      <li>Click <strong>Save</strong> to finalize and activate the plan.</li>
+                    </ul>
+                  </div>
+                </section>
+                <!-- 11. Fleet Owner Module -->
+                <section class="docs-section" id="fleet_owner_module">
+                  <h3 class="section-title"><span class="text-theme me-2">11.</span>Fleet Owner Module</h3>
+                  <p>How does Fleet Owner Module works?</p>
+                  <div class="section-content">
+                    <p><strong>Fleet Management</strong> allows Owners to manage their drivers, fleets, and required
+                      documentation directly from the admin panel.</p>
+                    <h5>👨‍💼 1. Fleet Owner Registration</h5>
+                    <p>A Fleet Owner starts by registering through the platform.<br>
+                      This action is submitted for <strong>Admin Approval</strong>.</p>
+
+                    <h5>✅ 2. Admin Approval</h5>
+                    <p>Once registered, the Admin reviews and approves the Fleet Owner profile.<br>
+                      Post approval, the Fleet Owner can start managing fleets and drivers.</p>
+
+                    <h5>🚘 3. Add Fleet</h5>
+                    <p>The approved Fleet Owner can add fleet details to the system.<br>
+                      This new fleet entry is also sent for <strong>Admin Approval</strong>.</p>
+
+                    <h5>✅ 4. Fleet Approval</h5>
+                    <p>Admin validates and approves the fleet.<br>
+                      After approval, the Fleet Owner can proceed to assign drivers.</p>
+
+                    <h5>👥 5. Add Driver</h5>
+                    <p>Fleet Owner adds drivers under the fleet.<br>
+                      Mandatory fields like name, contact, credentials, etc., are entered.</p>
+
+                    <h5>🔐 6. Driver Approval</h5>
+                    <p>The newly added driver must be approved by Admin.<br>
+                      After approval and fleet assignment, the driver can log in.</p>
+
+                    <h5>🚖 7. Driver Login & Ride</h5>
+                    <p>Once logged in, the driver can accept ride requests.<br>
+                      This marks the driver as active in the system.</p>
+
+                    <h5>🎯 8. Ride Flow</h5>
+                    <p>Driver picks up the user, completes the trip, and ends the ride.</p>
+
+                    <h5>💵 9. Payment & Commission</h5>
+                    <p>Payment can happen via:</p>
+                    <ul>
+                      <li>Cash</li>
+                      <li>Online/Owner Wallet</li>
+                    </ul>
+                    <p><strong>If the ride amount is collected online:</strong></p>
+                    <ul>
+                      <li>The <strong>Owner’s Wallet</strong> will fund the payment.</li>
+                      <li>The <strong>Driver’s Wallet</strong> will receive the trip fare.</li>
+                      <li>The <strong>Owner's commission</strong> is deducted from the driver's wallet automatically.
+                      </li>
+                    </ul>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Owner Management → Fleet Management</code></p>
+
+                    <!-- 11.1 Fleet Drivers -->
+                    <h5><strong>🔹 11.1 Fleet Drivers</strong></h5>
+                    <p>Add and manage drivers assigned under a fleet.</p>
+
+                    <p><strong>🛠️ Steps to Add a New Fleet Driver:</strong></p>
+                    <ul>
+                      <li>Select Area*</li>
+                      <li>Select Owner*</li>
+                      <li>Country*</li>
+                      <li>Enter the following details:
+                        <ul>
+                          <li>Name</li>
+                          <li>Mobile Number*</li>
+                          <li>Email*</li>
+                          <li>Password & Confirm Password*</li>
+                          <li>Gender*</li>
+                          <li>Upload Profile Photo (optional)</li>
+                        </ul>
+                      </li>
+                      <li>Click <strong>Add</strong> to save the driver</li>
+                    </ul>
+
+                    <!-- 11.2 Blocked Fleets -->
+                    <h5><strong>🔹 11.2 Blocked Fleets</strong></h5>
+                    <p>View drivers who are pending approval under a fleet. Admins can take the following actions:</p>
+                    <ul>
+                      <li>Approve</li>
+                      <li>Disapprove</li>
+                      <li>Edit</li>
+                    </ul>
+
+                    <!-- 11.3 Fleet Required Documents -->
+                    <h5><strong>🔹 11.3 Fleet Required Documents</strong></h5>
+                    <p>Set the documents that are required for fleet approval.</p>
+
+                    <p><strong>🛠️ To Add a Required Document:</strong></p>
+                    <ul>
+                      <li>Document Name*</li>
+                      <li>Image Type* (Front / Back / Both)</li>
+                      <li>Has Expiry Date?</li>
+                      <li>Has Identity Number?</li>
+                      <li>Is Required?</li>
+                      <li>Is Editable?</li>
+                    </ul>
+                    <p>✅ Documents can be enabled or disabled as needed.</p>
+
+                    <!-- 11.4 Manage Fleet -->
+                    <h5><strong>🔹 11.4 Manage Fleet</strong></h5>
+                    <p>View and manage all approved fleet owners. Available actions include:</p>
+                    <ul>
+                      <li>Edit</li>
+                      <li>Approve / Disapprove</li>
+                      <li>Assign</li>
+                      <li>Delete</li>
+                      <li>Add Fleet</li>
+                    </ul>
+                  </div>
+                </section>
+
+                <!-- 12. Set Price -->
+                <section class="docs-section" id="set_price">
+                  <h3 class="section-title"><span class="text-theme me-2">12.</span>Set Price</h3>
+
+                  <div class="section-content">
+                    <p>Configure pricing logic, ride fare breakdown, and commissions for each vehicle and transport
+                      type.</p>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Price Management → Set Price</code></p>
+
+                    <h5><strong>✅ Add Set Price</strong></h5>
+                    <p>Click <strong>Add</strong> and fill in the following details:</p>
+                    <ul>
+                      <li><strong>Zone</strong>, <strong>Transport Type</strong>, <strong>Vehicle Type</strong></li>
+                      <li><strong>Payment Type</strong></li>
+                      <li><strong>Admin Commission:</strong> Set % or fixed value (from Customer, Driver, or Owner)</li>
+                      <li><strong>Service Tax</strong></li>
+                      <li><strong>ETA Sequence</strong></li>
+                      <li><strong>Base Price</strong> and <strong>Base Distance</strong></li>
+                      <li><strong>Price per Distance</strong> and <strong>Time Price per Minute</strong></li>
+                      <li><strong>Waiting Charge</strong></li>
+                      <li><strong>Free Waiting Time:</strong> Before & After Ride Start</li>
+                      <li><strong>Enable Options:</strong> Airport Ride, Outstation Ride</li>
+                      <li><strong>Cancellation Fee:</strong> Set separately for User and Driver, and define who receives
+                        it</li>
+                    </ul>
+
+                    <h5><strong>💰 Fare Calculation Logic</strong></h5>
+                    <p><strong>Base Price</strong> applies up to the defined <strong>Base Distance</strong>.</p>
+                    <p>Beyond that:</p>
+                    <ul>
+                      <li><strong>Distance Fare =</strong> (Total Distance − Base Distance) × Price per Distance</li>
+                      <li><strong>Time Fare =</strong> Ride Duration × Time Price per Minute</li>
+                      <li><strong>Waiting Fare =</strong> (Total free waiting time - Waiting time from app) × Waiting
+                        charge</li>
+                      <li><strong>Subtotal =</strong> Base + Distance + Time + Waiting</li>
+                      <li><strong>Admin Commission =</strong> % of Subtotal</li>
+                      <li><strong>Tax =</strong> % of Subtotal</li>
+                      <li><strong>Total Fare =</strong> Subtotal + Commission + Tax</li>
+                    </ul>
+
+                    <h5><strong>❌ Cancellation Fee</strong></h5>
+                    <ul>
+                      <li>Charged based on the user's reason for cancellation.</li>
+                      <li><strong>If Cash:</strong> Collected during the user's next ride.</li>
+                      <li><strong>If Wallet:</strong> Deducted immediately from the user's balance.</li>
+                      <li>The recipient of the fee (Admin or Driver) can be selected under the <strong>“Fee Goes
+                          To”</strong> field in the admin panel.</li>
+                      <li>If the <strong>driver cancels</strong> the ride, the cancellation fee will be deducted from
+                        the driver according to the <strong>“Cancellation Fee for Driver”</strong> value set in the
+                        admin panel.</li>
+                    </ul>
+                  </div>
+                </section>
+
+                <!-- 13. My Services -->
+                <section class="docs-section" id="my_services">
+                  <h3 class="section-title"><span class="text-theme me-2">13.</span>My Services</h3>
+
+                  <div class="section-content">
+                    <p><strong>Configure and manage the available vehicle services</strong> such as Taxi, Delivery, or
+                      All, with detailed trip and vehicle setup.</p>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Price Management → Vehicle Type</code></p>
+
+                    <h5><strong>✅ Steps to Add a Vehicle Type:</strong></h5>
+                    <ul>
+                      <li>Click on <strong>Add Vehicle</strong></li>
+                      <li>Fill in the following required fields:</li>
+                      <ul>
+                        <li><strong>Transport Type*:</strong> Choose from:
+                          <ul>
+                            <li>Taxi</li>
+                            <li>Delivery</li>
+                            <li>All</li>
+                          </ul>
+                        </li>
+
+                        <li><strong>Icon Type*:</strong> Select from available categories:
+                          <ul>
+                            <li>Car, Bike, Auto, Truck</li>
+                            <li>EHC, VHC, Hatchback, HCV, LCV, MCV</li>
+                            <li>Luxury, Premium, SUV</li>
+                          </ul>
+                        </li>
+
+                        <li><strong>Vehicle Image*:</strong> Upload a clear vehicle image (Recommended size:
+                          <code>512px × 512px</code>)
+                        </li>
+                        <li><strong>Name*:</strong> Enter a vehicle type name</li>
+                        <li><strong>Short Description*:</strong> Enter a brief summary</li>
+                        <li><strong>Description*:</strong> Provide detailed information</li>
+
+                        <li><strong>Trip Dispatch Type*:</strong> Select dispatch logic:
+                          <ul>
+                            <li>Normal – Auto-assigned rides</li>
+                            <li>Bidding – Driver bidding for rides</li>
+                            <li>All – Support both modes</li>
+                          </ul>
+                        </li>
+
+                        <li><strong>Supported Other Vehicle Types:</strong> If the service is compatible with multiple
+                          vehicle types, select additional vehicle types here.</li>
+                      </ul>
+
+                      <li>Click <strong>Save</strong> to finalize and enable the service.</li>
+                    </ul>
+
+                    <p><strong>💡 Note:</strong> Ensure that <strong>My Services</strong> is enabled for the selected
+                      <em>Supported Other Vehicle Types</em> to allow proper service availability across platforms.
+                    </p>
+                  </div>
+                </section>
+
+                <!-- 14.peak zone -->
+
+                <section class="docs-section" id="peak_zone">
+                  <h3 class="section-title"><span class="text-theme me-2">14.</span>Peak Zone Settings</h3>
+
+                  <div class="section-content">
+                    <p><strong>Configure and enable dynamic pricing</strong> during high-demand periods in specific
+                      areas using Peak Zone logic.</p>
+
+                    <p>📍 <strong>Admin Path:</strong> <code>Home → Price Management → Zone</code></p>
+
+                    <h5><strong>✅ Steps to Configure Peak Zone:</strong></h5>
+                    <ul>
+                      <li>Enable the <strong>Peak Zone</strong> toggle</li>
+                      <li>Fill in the following required fields in the zone details:</li>
+                      <ul>
+                        <li><strong>Peak Zone Ride Count*:</strong> Minimum number of rides needed in a zone to trigger
+                          peak status
+                          <ul>
+                            <li>Example: <code>2</code></li>
+                          </ul>
+                        </li>
+
+                        <li><strong>Peak Zone Radius*:</strong> Radius (in kilometers) within which the ride count is
+                          evaluated
+                          <ul>
+                            <li>Example: <code>3</code></li>
+                          </ul>
+                        </li>
+
+                        <li><strong>Peak Zone Selection Duration in mins*:</strong> Time frame to monitor ride count
+                          <ul>
+                            <li>Example: <code>15</code></li>
+                          </ul>
+                        </li>
+
+                        <li><strong>Peak Zone Duration in mins*:</strong> Duration the zone remains active once peak is
+                          triggered
+                          <ul>
+                            <li>Example: <code>15</code></li>
+                          </ul>
+                        </li>
+
+                        <li><strong>Peak Zone Surge Percentage*:</strong> Extra fare percentage applied to rides in the
+                          peak zone
+                          <ul>
+                            <li>Example: <code>20%</code></li>
+                          </ul>
+                        </li>
+                      </ul>
+
+                      <li>Click <strong>Save</strong> to apply and activate Peak Zone settings.</li>
+                    </ul>
+
+                    <p><strong>💡 Note:</strong> Once active, the <strong>Peak Zone Surge Percentage</strong> is
+                      automatically calculated and collected from the <em>customer</em> during fare estimation and final
+                      billing.</p>
+
+                    <h5 class="mt-4"><strong>▶️ See How It Works (Driver App View):</strong></h5>
+                    <div class="ratio ratio-16x9" style="max-width: 600px;">
+                      <iframe src="https://www.youtube.com/embed/mcKBQlrZEBE" title="Peak Zone Demo - Driver App"
+                        frameborder="0" allowfullscreen>
+                      </iframe>
+                    </div>
+                  </div>
+                </section>
+
+
+
+
+                <!-- 15. My Route Bookings -->
+                <section class="docs-section" id="my_route_bookings">
+                  <h3 class="section-title"><span class="text-theme me-2">15.</span>My Route Booking</h3>
+
+                  <div class="section-content">
+                    <p><strong>Enable and manage the My Route Booking feature</strong> that allows drivers to receive
+                      ride requests aligned with their regular commute routes.</p>
+
+                    <p>📍 <strong>Admin Path:</strong>
+                      <code>Home → Business Settings → Customization Settings → Enable "My Route Booking Settings"</code>
+                    </p>
+
+                    <h5><strong>✅ How It Works:</strong></h5>
+                    <ul>
+                      <li>Once enabled from the admin panel, the <strong>"My Route Booking"</strong> toggle appears in
+                        the <strong>Accounts page</strong> of the Driver App.</li>
+                      <li>Drivers can activate the toggle and add their preferred route address.</li>
+                      <li>The system evaluates two conditions to match rides:
+                        <ul>
+                          <li>📌 The ride must follow the same route/address added by the driver.</li>
+                          <li>📍 The ride drop point must be within a <strong>5 km radius</strong> of the driver's
+                            saved route.</li>
+                        </ul>
+                      </li>
+                      <li>If both conditions are met, the ride request is shown only to the matched driver.</li>
+                    </ul>
+
+                    <p><strong>💡 Note:</strong> <em>Enable My Route Booking Feature (Only for Normal Rides)</em></p>
+                  </div>
+                </section>
+
+
+                <!-- 16. Preferences -->
+                <section class="docs-section" id="preferences">
+                  <h3 class="section-title"><span class="text-theme me-2">16.</span>Preferences</h3>
+
+                  <div class="section-content">
+                    <p><strong>Manage Preferences feature</strong> that allows drivers to receive
+                      ride requests aligned with their Preference.</p>
+
+                    <p>📍 <strong>Admin Path:</strong>
+                      <code>Masters → Preferences</code>
+                    </p>
+
+                    <h5><strong>✅ How It Works:</strong></h5>
+                    <ul>
+                      <li>These preferences can be charged according to prices set for the corresponding vehicles and zones.</li>
+                      <li>Once set from the admin panel, the <strong>"Preferences"</strong> setting appears in the Driver App.</li>
+                      <li>Drivers can activate the toggle and add their preferences.</li>
+                      <li>The system evaluates following condition to match rides:
+                        <ul>
+                          <li>📌 The driver must have enable at the least the preferences selected by the user for the Ride.</li>
+                        </ul>
+                      </li>
+                      <li>If condition is met, the ride request is shown to the matched driver.</li>
+                    </ul>
+
+                    <p><strong>💡 Note:</strong> <em>The prices for Preferences listed must be set in the admin panel for the Setprice </em></p>
+                  </div>
+                </section>
+
+                <!-- 17. User Bulk Upload -->
+                <section class="docs-section" id="user_bulk_upload">
+                  <h3 class="section-title"><span class="text-theme me-2">17.</span>User and Driver Bulk Upload</h3>
+
+                  <div class="section-content">
+                    <p><strong>Manage bulk user and driver uploads</strong> to upload multiple users at once.</p>
+
+                    <p>📍 <strong>Admin Path (Users):</strong>
+                      <code>Users → Customer Management → User Bulk Upload</code>
+                    </p>
+                     <p>📍 <strong>Admin Path (Drivers):</strong>
+                      <code>Users → Driver Management → Driver Bulk Upload</code>
+                    </p>
+
+                    <h5><strong>✅ How It Works:</strong></h5>
+                    <ul>                      
+                      <li><strong>Download Sample Template</strong> – Get the Excel template with predefined columns.</li>
+                      <li><strong>Fill Data </strong> – Add details  into the template.</li>
+                      <li><strong>Upload File </strong>– Upload the completed Excel file through the bulk upload option.</li>
+                       <li>Validation:
+                        <ul>
+                          <li>📌 Valid rows are stored in the Table.</li>
+                          <li>📌 Invalid rows are saved in a separate error file for correction.</li>
+                        </ul>
+                      </li>
+                       <li>Download the error file, fix the issues, and re-upload it again.</li>
+                    </ul>
+
+                    <p><strong>💡 Note:</strong> <em>For Drivers Upload the document in admin panel or Mobile App </em></p>
+                    <h5><strong>✅ May Sure that You have Setup Properly:</strong></h5>
+                    <li><strong>QUEUE_CONNECTION</strong> – In the .env file, change the QUEUE_CONNECTION value from <code>sync</code> to <code>database</code>.</li>
+                    <li><strong>Supervisor</strong> – <code><a style="text-decoration: none;" href="backend-config.html">Supervisor Setup</a></code>.</li>
+                  </div>
+                </section>
+
+
+                <div class="d-flex justify-content-between mt-4">
+                  <a href="admin-app-setup.html" class="btn btn-secondary">&larr; Previous</a>
+                  <a href="mapkey-guidebook.html" class="btn btn-theme">Next &rarr;</a>
+                </div>
+            </article>
+          </div>
+          <div class="col-lg-3">
+            <div class="docs-toc" id="small-nav">
+              <nav id="toc" class="toc">
+                <nav id="docs-nav" class="docs-nav navbar">
+                  <ul class="section-items list-unstyled nav flex-column pb-3">
+                    <li class="nav-item section-title mt-3"><a class="nav-link scrollto active" href="#section-3"><span
+                          class="theme-icon-holder me-2"><i class="fas fa-box"></i></span>Admin Panel Guidebook</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#overview">1.Overview</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#user_referral_setup">2.User Referral
+                        Setup</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#driver_incent">3.Driver Incentives</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#driver_rewards">4.Driver Rewards</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#surge_setup">5.Surge Setup</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#customization_settings">6.Customization
+                        Settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#heatmap_godseye">7.Heat Map & God’s Eye</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#bidding_setup">8.Bidding Setup</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#rental_package_types">9.Rental Package
+                        Types</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#subscription_settings">10.Subscription
+                        Settings</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#fleet_owner_module">11.Fleet Owner
+                        Module</a></li>
+                    <li class="nav-item"><a class="nav-link scrollto" href="#set_price">12.Set Price
+                      </a></li>
+
+                    <li class="nav-item"><a class="nav-link scrollto" href="#my_services">13.My Services
+                      </a></li>
+
+                    <li class="nav-item"><a class="nav-link scrollto" href="#peak_zone">14.Peak Zone Settings
+                      </a></li>
+                      <li class="nav-item"><a class="nav-link scrollto" href="#my_route_bookings">15.My Route Booking
+                      </a></li>
+                      <li class="nav-item"><a class="nav-link scrollto" href="#preferences">16. Preferences
+                      </a></li>
+                        <li class="nav-item"><a class="nav-link scrollto" href="#user_bulk_upload">17. User Bulk Upload
+                      </a></li>
+                  </ul>
+                </nav>
+            </div>
+          </div>
+
+          <div class="col-lg-9">
+            <footer class="footer">
+              <div class="container text-center py-5">
+                <!--/* This template is free as long as you keep the footer attribution link. If you'd like to use the template without the attribution link, you can buy the commercial license via our website: themes.3rdwavemedia.com Thank you for your support. :) */-->
+                <small class="copyright">Misoftwares</small>
+                <ul class="social-list list-unstyled pt-4 mb-0">
+                  <li class="list-inline-item"><a href="#"><i class="fab fa-twitter fa-fw"></i></a></li>
+                  <li class="list-inline-item"><a href="#"><i class="fab fa-facebook-f fa-fw"></i></a></li>
+                  <li class="list-inline-item">
+                    <a href="https://www.instagram.com/mi_softwares/" target="_blank" rel="noopener noreferrer">
+                      <i class="fab fa-instagram fa-fw"></i>
+                    </a>
+                  </li>
+                </ul><!--//social-list-->
+              </div>
+            </footer>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div><!--//docs-wrapper-->
+
+  <!-- Optional: Custom CSS for dark theme -->
+  <style>
+    .hljs {
+      background: #000000;
+      color: #ffffff;
+    }
+  </style>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- highlight.js JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+  <!-- Javascript -->
+  <script src="assets/plugins/popper.min.js"></script>
+  <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+
+
+  <!-- Page Specific JS -->
+  <script src="assets/plugins/smoothscroll.min.js"></script>
+  <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.15.8/highlight.min.js"></script> -->
+  <!-- <script src="assets/js/highlight-custom.js"></script>  -->
+  <script src="assets/plugins/simplelightbox/simple-lightbox.min.js"></script>
+  <script src="assets/plugins/gumshoe/gumshoe.polyfills.min.js"></script>
+  <script src="assets/js/docs.js"></script>
+  <script src="assets/js/other.js"></script>
+
+</body>
+
+</html>
